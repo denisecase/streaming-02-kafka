@@ -1,9 +1,6 @@
 # API Reference
 
-Auto-generated from Python docstrings.
+Generated from the docstrings in **src/**.
+Clear docstrings make this page useful.
 
-## Kafka Entry Points
-
-::: streaming.kafka_producer_case
-
-::: streaming.kafka_consumer_case
+::: streaming
