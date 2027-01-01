@@ -10,17 +10,17 @@ OBS: You do not need to read or modify this file.
 
 from typing import Any
 
-from streaming import kafka_consumer_case, kafka_producer_case
+from streaming import kafka_consumer, kafka_producer
 
 
 def test_consumer_module_imports() -> None:
     """Consumer module should import without running Kafka operations."""
-    assert kafka_consumer_case is not None
+    assert kafka_consumer is not None
 
 
 def test_producer_module_imports() -> None:
     """Producer module should import without running Kafka operations."""
-    assert kafka_producer_case is not None
+    assert kafka_producer is not None
 
 
 def test_consumer_process_message_returns_nonempty_row() -> None:
@@ -30,7 +30,7 @@ def test_consumer_process_message_returns_nonempty_row() -> None:
         "region_id": "US-MO",
     }
 
-    result = kafka_consumer_case.process_message(row)
+    result = kafka_consumer.process_message(row)
 
     assert isinstance(result, dict)
     assert result
@@ -44,7 +44,7 @@ def test_producer_get_message_key_returns_nonempty_string() -> None:
         "region_id": "US-MO",
     }
 
-    key = kafka_producer_case.get_message_key(message)
+    key = kafka_producer.get_message_key(message)
 
     assert isinstance(key, str)
     assert key.strip()

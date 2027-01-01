@@ -1,4 +1,4 @@
-"""src/streaming/kafke_producer_case.py - Kafka producer example.
+"""src/streaming/kafka_producer.py - Kafka producer example.
 
 Reads sales from data/sales.csv
 and sends records to a Kafka topic one message at a time.
@@ -14,7 +14,7 @@ Date: 2026-05
 
 Terminal command to run this file from the root project folder:
 
-    uv run python -m streaming.kafka_producer_case
+    uv run python -m streaming.kafka_producer
 
 OBS:
   Don't edit this file - it should remain a working example.
@@ -38,8 +38,8 @@ from datafun_streaming.kafka.kafka_producer_utils import (
     produce_kafka_message,
 )
 from datafun_streaming.kafka.kafka_settings import KafkaSettings
-from datafun_toolkit.logger import get_logger, log_header, log_path
 from dotenv import load_dotenv
+from privacy_logger.logger import get_logger, log_header, log_path
 
 from streaming.core.utils import log_env_vars
 

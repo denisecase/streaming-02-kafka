@@ -1,6 +1,6 @@
 # Project Instructions
 
-Use with the [EPIC Workflows](https://applied-python.github.io/epic/).
+Use with the [EPIC Workflows](https://professional-analytics.github.io/epic/).
 
 ## Topic
 
@@ -22,8 +22,8 @@ Review these files before making changes:
 
 | File | Purpose |
 | --- | --- |
-| `src/streaming/kafka_producer_case.py` | Produces sales messages to Kafka |
-| `src/streaming/kafka_consumer_case.py` | Consumes raw messages from Kafka |
+| `src/streaming/kafka_producer.py` | Produces sales messages to Kafka |
+| `src/streaming/kafka_consumer.py` | Consumes raw messages from Kafka |
 | `src/streaming/core/utils.py` | Provides shared project helpers |
 
 The example data starts in:
@@ -34,12 +34,18 @@ data/sales.csv
 
 Run commands are in `README.md`.
 
+## Explore the Example Project
+
+Read the project and run it before making any changes.
+Look at the terminal output, the files in **data/output/**, and **project.log**.
+These results are your baseline for comparison.
+
 ## Perform a First Technical Modification
 
-Copy the consumer case file:
+Copy the consumer file:
 
 ```text
-src/streaming/kafka_consumer_case.py
+src/streaming/kafka_consumer.py
 ```
 
 Rename your copy:
@@ -47,6 +53,9 @@ Rename your copy:
 ```text
 src/streaming/kafka_consumer_yourname.py
 ```
+
+Use your name or any professional alias, in lowercase with underscores.
+For full credit, include it in the name of each code file you create.
 
 Run your copied file and make one small change.
 
@@ -67,7 +76,7 @@ You can leave the producer unchanged.
 
 To customize the producer:
 
-1. Copy `src/streaming/kafka_producer_case.py`.
+1. Copy `src/streaming/kafka_producer.py`.
 2. Rename it `src/streaming/kafka_producer_yourname.py`.
 3. Change the message source or message fields.
 4. Add your run command to README.md.
@@ -89,7 +98,7 @@ Document your work in `docs/index.md`.
 
 Explain:
 
-- what changed from the case example
+- what changed from the example
 - what your producer sends
 - what your consumer receives
 - what you learned from watching messages move through Kafka
@@ -121,3 +130,6 @@ Streaming systems must be:
 
 Remove example instructions that no longer apply,
 so the README, docs/, and src/ present **your work**.
+
+Run your finished project and commit **project.log**
+as evidence that it ran successfully.
